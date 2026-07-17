@@ -1,0 +1,351 @@
+phrase,intent
+could you remove driftpad for me,remove
+download darkforge,install
+i would like to install quantumvault,install
+download and install make,install
+does tree exist in the package manager,search
+search packages for gimp,search
+remove luminos from this machine,remove
+id like to uninstall wget,remove
+"i dont have prismview, can you get it",install
+i want to know if blinkshot is available,search
+check the repos for orbita,search
+look in the repos for frostpanel,search
+look in the repos for inkscape,search
+"zenwire is taking up space, remove it",remove
+add the wget package to my system,install
+check the repos for redis,search
+can you remove neonpad,remove
+can you get quantumvault for me,install
+could you install darkforge for me,install
+install btop right now,install
+find me transmission,search
+find me make,search
+grab hexstream,install
+what packages are available for prismview,search
+is luminos available in the repository,search
+i dont want terralink anymore,remove
+is rust in the repos,search
+search the repos for orbita,search
+can you delete blinkshot for me,remove
+can you install curl,install
+take off git,remove
+clean up obs,remove
+i want to remove tree,remove
+take flatpak out,remove
+check if vim is available,search
+"i dont use arcflow anymore, remove it",remove
+grab cmake,install
+get vlc,install
+i need the mongodb package,install
+"i want to use ripgrep, can you install it",install
+look for the arcflow package,search
+install slack,install
+purge ghostwriter from my system,remove
+show me packages for flashnote,search
+set java up,install
+can you remove php,remove
+drop prismview,remove
+install flashnote please,install
+drop neofetch,remove
+can you search for mysql,search
+erase python3,remove
+i want to install duskrender,install
+can you search for gcc,search
+i dont need discord anymore,remove
+find anything related to thunderbird,search
+can we install codebeam,install
+uninstall the openssh package,remove
+i need curl installed,install
+grab starforge for me,install
+i need apache2 installed,install
+i need sonicblend,install
+purge echopulse from my system,remove
+set up frostpanel,install
+install synthwave-player if its available,install
+i want to remove orbita,remove
+i dont want wget anymore,remove
+uninstall neovim,remove
+can you install htop for me,install
+can you uninstall python3,remove
+can i get hexstream from the package manager,search
+i want to know if imagemagick is available,search
+i want to uninstall ionvault,remove
+make tree available on my machine,install
+can you uninstall java for me,remove
+how can i uninstall npm,remove
+"i dont use code anymore, remove it",remove
+is neonterm in the package list,search
+get firefox for me,install
+"i want to use lutris, can you install it",install
+drop driftpad,remove
+put lutris on my computer,install
+find postgresql,search
+can you find sonicblend,search
+how can i install steam,install
+can you install inkscape for me,install
+remove driftpad,remove
+search virtualbox,search
+i no longer need nodejs,remove
+i want neonterm gone,remove
+check the repos for synthwave-player,search
+show results for gimp,search
+download git,install
+can you uninstall hexstream for me,remove
+id like to uninstall vim,remove
+grab arcflow,install
+search packages for discord,search
+show results for frostpanel,search
+"i dont have go, can you get it",install
+look vscode up in the repos,search
+can i install snap,search
+install the inkscape package,install
+i want to get rid of spotify,remove
+set up obs on my machine,install
+i want to get mysql,install
+i need tree,install
+remove duskrender,remove
+is fastfetch installable,search
+install neovim please,install
+show me what comes up for vlc,search
+can we install ghostwriter,install
+i want to get rid of gimp,remove
+i want to install fish,install
+look in the repos for ghostwriter,search
+erase codebeam,remove
+"vaultkey is taking up space, remove it",remove
+take vlc off my system,remove
+i need to install neofetch,install
+can we remove sqlite,remove
+i want thunderbird on my system,install
+remove hexstream from this machine,remove
+how do i remove libreoffice,remove
+i need duskrender installed,install
+delete php,remove
+can you uninstall slack,remove
+add ionvault to my system,install
+could you install snap for me,install
+make go available on my machine,install
+can i install thunderbird,search
+i want to uninstall wine,remove
+"i installed gcc by mistake, remove it",remove
+is htop in the package list,search
+can you install java,install
+"i dont use slack anymore, remove it",remove
+can you install virtualbox,install
+set up snap,install
+find me echopulse,search
+find prismview,search
+is docker available,search
+uninstall neofetch,remove
+uninstall the lutris package,remove
+please remove echopulse,remove
+show results for discord,search
+take lutris off my system,remove
+install ripgrep on this machine,install
+grab echopulse for me,install
+how can i uninstall kdenlive,remove
+download tmux,install
+find packages related to firefox,search
+set up neonpad on my machine,install
+does skybridge exist in the package manager,search
+clean up gcc,remove
+put qbittorrent on my computer,install
+id like to install inkscape,install
+get prismview installed,install
+can i install slack,search
+purge ruby,remove
+get ffmpeg installed,install
+show me what comes up for hexstream,search
+install curl please,install
+remove imagemagick,remove
+i dont need mongodb anymore,remove
+set hexstream up,install
+get sonicblend off my computer,remove
+how do i install nodejs,install
+can you find transmission,search
+i want to install zoom,install
+go ahead and install slack,install
+is quantumvault installable,search
+take vaultkey out,remove
+delete rust,remove
+is sqlite in the repos,search
+check if mongodb is available,search
+wipe go,remove
+please remove zenwire,remove
+look for the blender package,search
+i no longer need gcc,remove
+can you install ruby for me,install
+take blender off my system,remove
+wipe sonicblend,remove
+delete git,remove
+any packages matching go,search
+show me packages for steam,search
+do you have neofetch,search
+check if python3 exists,search
+does vim exist in the package manager,search
+i would like to have npm,install
+what is the package name for curl,search
+download and install frostpanel,install
+can you delete docker for me,remove
+what packages are available for kdenlive,search
+can you search for ffmpeg,search
+i would like to have blender,install
+is perl available,search
+look for zsh,search
+i would like to install flatpak,install
+add vaultkey,install
+remove the btop package,remove
+look nodejs up in the repos,search
+show me bat,search
+add the postgresql package to my system,install
+add the pixeldrift package to my system,install
+how can i install wget,install
+"orbita is taking up space, remove it",remove
+is zsh available in the repository,search
+how do i uninstall qbittorrent,remove
+find driftpad,search
+make echopulse available on my machine,install
+is inkscape in the package list,search
+install vscode right now,install
+add discord,install
+can you look up neonpad,search
+install make on this machine,install
+uninstall luminos,remove
+how can i install spotify,install
+i would like to have redis,install
+strip fzf from my system,remove
+set up postgresql,install
+please uninstall pulsetrack,remove
+install the docker package,install
+find packages related to sqlite,search
+search the repos for driftpad,search
+i need to find arcflow,search
+show me vlc,search
+is audacity a package,search
+i want qbittorrent gone,remove
+get neonpad off my computer,remove
+could you remove terralink for me,remove
+show me packages for cloudweave,search
+remove inkscape from this machine,remove
+can you remove imagemagick,remove
+i want qbittorrent on my system,install
+can you look up ffmpeg,search
+get rid of frostpanel,remove
+please uninstall apache2,remove
+i want to get neovim,install
+is prismview available in the repository,search
+install the fastfetch package,install
+add luminos,install
+can you look up wget,search
+get the synthwave-player package,install
+i need the openssh package,install
+is npm a package,search
+look for the php package,search
+find the make package,search
+add codebeam to my system,install
+install vim,install
+can i get pixeldrift from the package manager,search
+"i dont have python3, can you get it",install
+query lutris,search
+install terralink,install
+any packages matching ghostwriter,search
+id like to install neonterm,install
+i dont have imagemagick installed,install
+do you have synthwave-player,search
+how do i install mongodb,install
+i dont have audacity installed,install
+i want vscode on my system,install
+please install frostpanel,install
+get the flatpak package,install
+look up pulsetrack,search
+please uninstall kdenlive,remove
+how can i uninstall sonicblend,remove
+purge openssh from my system,remove
+how do i uninstall mongodb,remove
+remove the lutris package,remove
+go ahead and install arcflow,install
+i want to remove imagemagick,remove
+add transmission to my system,install
+can we install flashnote,install
+install nginx if its available,install
+uninstall the go package,remove
+i need the rust package,install
+can you get obs for me,install
+show me neofetch,search
+set cloudweave up,install
+check if sonicblend is available,search
+strip neovim from my system,remove
+can you get neonterm for me,install
+set up cmake on my machine,install
+is ionvault available,search
+get pixeldrift installed,install
+could you install zsh for me,install
+i need to find neonpad,search
+i want to uninstall pulsetrack,remove
+purge tmux,remove
+is vaultkey in the repos,search
+search for flatpak,search
+purge inkscape,remove
+please install zsh,install
+get fzf for me,install
+find the tmux package,search
+find packages related to echopulse,search
+i want to get rid of vlc,remove
+what packages are available for fish,search
+go ahead and install orbita,install
+how do i install code,install
+get rid of cmake,remove
+i dont have hexstream installed,install
+what is the package name for codebeam,search
+get htop,install
+remove the luminos package,remove
+i need to install npm,install
+take off redis,remove
+i want to get kdenlive,install
+how do i uninstall quantumvault,remove
+i need wine,install
+get perl,install
+take off quantumvault,remove
+find the ruby package,search
+i want to know if inkscape is available,search
+is sonicblend installable,search
+i dont need cloudweave anymore,remove
+do you have wine,search
+grab zoom for me,install
+find anything related to fzf,search
+please install ruby,install
+do we have terralink in the repos,search
+search for snap,search
+could you remove fish for me,remove
+download and install nginx,install
+put vim on my computer,install
+get the go package,install
+id like to install vaultkey,install
+search the repos for java,search
+please remove duskrender,remove
+can you delete npm for me,remove
+get rid of ffmpeg,remove
+can we remove firefox,remove
+search for redis,search
+can you uninstall vim for me,remove
+can you uninstall make,remove
+query neonterm,search
+look for docker,search
+look for openssh,search
+erase git,remove
+search terralink,search
+i no longer need sqlite,remove
+install firefox on this machine,install
+"i installed blender by mistake, remove it",remove
+i would like to install openssh,install
+how do i remove blinkshot,remove
+i need to install ionvault,install
+get git for me,install
+how do i remove inkscape,remove
+can you find firefox,search
+check if gcc exists,search
+look up cloudweave,search
+"i want to use fish, can you install it",install
+look up frostpanel,search
+check if luminos exists,search

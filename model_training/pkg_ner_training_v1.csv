@@ -1,0 +1,1246 @@
+phrase,word,label
+search the repos for GParted,GParted,program
+any packages matching Timeshift?,Timeshift,program
+i want to know if Kdenlive is available,Kdenlive,program
+i need Wine installed,Wine,program
+look up GCC,GCC,program
+i would like to install NovaDock,NovaDock,program
+can you find btop?,btop,program
+how do i install LibreOffice?,LibreOffice,program
+i want to get KeePassXC,KeePassXC,program
+delete VirtualBox,VirtualBox,program
+is Perl available?,Perl,program
+can you install Python3 for me?,Python3,program
+uninstall the Wireshark package,Wireshark,program
+what packages are available for Transmission?,Transmission,program
+how do i remove Java?,Java,program
+strip ProxLink out,ProxLink,program
+can you find Perl?,Perl,program
+can you search for OpenSSH?,OpenSSH,program
+i dont need Brave anymore,Brave,program
+can you uninstall FFmpeg?,FFmpeg,program
+is Postman in the repos?,Postman,program
+delete fzf,fzf,program
+check if Darktable exists in the repos,Darktable,program
+go ahead and install tmux,tmux,program
+get PostgreSQL for me,PostgreSQL,program
+can i install Krita?,Krita,program
+check if btop is available,btop,program
+is npm in the repos?,npm,program
+can you install tmux?,tmux,program
+uninstall Darktable,Darktable,program
+uninstall Timeshift,Timeshift,program
+"i dont have bat, can you get it?",bat,program
+search the repos for StarDrop,StarDrop,program
+i want to get NovaDock,NovaDock,program
+look for Obsidian,Obsidian,program
+please remove bat,bat,program
+look for NovaDock,NovaDock,program
+how do i install Java?,Java,program
+"i installed btop by mistake, remove it",btop,program
+what packages are available for KeePassXC?,KeePassXC,program
+find the Brave package,Brave,program
+could you install Nmap for me?,Nmap,program
+find the KeePassXC package,KeePassXC,program
+can you look up Steam for me?,Steam,program
+look for Git,Git,program
+show me results for vim,vim,program
+query the repos for Krita,Krita,program
+wipe Handbrake from my machine,Handbrake,program
+get rid of Java,Java,program
+go ahead and install vim,vim,program
+i need to get Ansible installed,Ansible,program
+remove the Rust package,Rust,program
+get Wine installed,Wine,program
+purge GlowEdit from my system,GlowEdit,program
+search for Blender,Blender,program
+id like to have Thunderbird installed,Thunderbird,program
+"i dont have Shotcut, can you get it?",Shotcut,program
+do we have qBittorrent in the repos?,qBittorrent,program
+is OpenSSH available?,OpenSSH,program
+drop Shotcut from my system,Shotcut,program
+"Firefox is taking up space, remove it",Firefox,program
+i need PHP installed,PHP,program
+i no longer need OBS,OBS,program
+query the repos for Remmina,Remmina,program
+is CMake available in the repository?,CMake,program
+can you look up CMake for me?,CMake,program
+please install bat,bat,program
+i want to get rid of FFmpeg,FFmpeg,program
+can i install Nmap?,Nmap,program
+please remove vim,vim,program
+i need VLC installed,VLC,program
+can you uninstall QEMU?,QEMU,program
+"i dont use Signal anymore, remove it",Signal,program
+i need to get btop installed,btop,program
+i dont need Spotify anymore,Spotify,program
+how do i install Ansible?,Ansible,program
+i want to know if Firefox is available,Firefox,program
+"i dont use Transmission anymore, remove it",Transmission,program
+remove EchoVault,EchoVault,program
+uninstall the QEMU package,QEMU,program
+how do i install GCC?,GCC,program
+i want Docker on my system,Docker,program
+make GIMP available on this machine,GIMP,program
+please install Postman,Postman,program
+check if Ansible exists in the repos,Ansible,program
+query the repos for IonBridge,IonBridge,program
+can you search for Signal?,Signal,program
+please uninstall ripgrep,ripgrep,program
+look up PyCharm in the repos,PyCharm,program
+can you uninstall StarDrop?,StarDrop,program
+can you uninstall VirtualBox for me?,VirtualBox,program
+query the repos for Nginx,Nginx,program
+install the CloudSync package,CloudSync,program
+show me what comes up for qBittorrent,qBittorrent,program
+look for EchoVault,EchoVault,program
+get the StarDrop package,StarDrop,program
+download and install Krita,Krita,program
+does Krita exist in the package manager?,Krita,program
+can you look up GIMP for me?,GIMP,program
+uninstall the ImageMagick package,ImageMagick,program
+look for Perl in the package manager,Perl,program
+is Kdenlive in the repos?,Kdenlive,program
+is htop a package?,htop,program
+i want Ansible on my system,Ansible,program
+find anything related to Telegram,Telegram,program
+can you search for Nginx?,Nginx,program
+how do i install Nmap?,Nmap,program
+can you find Nginx?,Nginx,program
+is Ansible available?,Ansible,program
+could you remove Chromium for me?,Chromium,program
+i need to get CMake installed,CMake,program
+any packages matching Ruby?,Ruby,program
+i want to remove Obsidian,Obsidian,program
+is SkyPanel available in the repository?,SkyPanel,program
+check if VirtualBox exists in the repos,VirtualBox,program
+can you install FileZilla?,FileZilla,program
+grab Darktable for me,Darktable,program
+can we get Wireshark installed?,Wireshark,program
+search the repos for Audacity,Audacity,program
+get the Lutris package,Lutris,program
+is Java installable?,Java,program
+can you install qBittorrent?,qBittorrent,program
+install the Darktable package,Darktable,program
+can you remove Steam?,Steam,program
+check if PixelForge is available,PixelForge,program
+can you search for OBS?,OBS,program
+query the repos for Node.js,Node.js,program
+look for btop in the package manager,btop,program
+can you look up fzf for me?,fzf,program
+download and install NeonShell,NeonShell,program
+i want to install curl,curl,program
+i want to uninstall VS Code,VS Code,program
+search the repos for Timeshift,Timeshift,program
+can you uninstall Ruby?,Ruby,program
+i want to get Zoom,Zoom,program
+does Zoom exist in the package manager?,Zoom,program
+uninstall GCC,GCC,program
+"i want to use btop, can you install it?",btop,program
+erase Python3,Python3,program
+delete Postman,Postman,program
+could you install Flatpak for me?,Flatpak,program
+"i want to use Docker, can you install it?",Docker,program
+can you remove Wireshark?,Wireshark,program
+do we have Go in the repos?,Go,program
+query the repos for tmux,tmux,program
+get rid of Chromium,Chromium,program
+does Steam exist in the package manager?,Steam,program
+"i dont have OpenSSH, can you get it?",OpenSSH,program
+uninstall Audacity,Audacity,program
+i would like to install qBittorrent,qBittorrent,program
+do we have ProxLink in the repos?,ProxLink,program
+find Perl,Perl,program
+get fzf off my computer,fzf,program
+purge zsh from my system,zsh,program
+i need Inkscape installed,Inkscape,program
+set up Blender for me,Blender,program
+grab PHP for me,PHP,program
+"i installed GCC by mistake, remove it",GCC,program
+please install Flatpak,Flatpak,program
+please install Discord,Discord,program
+get rid of npm,npm,program
+is Blender available?,Blender,program
+grab Wireshark for me,Wireshark,program
+look for the VaultPass package,VaultPass,program
+i want to remove Ansible,Ansible,program
+i need fish installed,fish,program
+find Neovim,Neovim,program
+find the Rust package,Rust,program
+"PyCharm is taking up space, remove it",PyCharm,program
+look up ImageMagick in the repos,ImageMagick,program
+uninstall Java,Java,program
+i want to get GIMP,GIMP,program
+how can i install Wine?,Wine,program
+get rid of Postman,Postman,program
+remove the Krita package,Krita,program
+"i dont use ProxLink anymore, remove it",ProxLink,program
+please install Brave,Brave,program
+get rid of PyCharm,PyCharm,program
+set up Postman on my machine,Postman,program
+find the PyCharm package,PyCharm,program
+get Neovim for me,Neovim,program
+can you search for FileZilla?,FileZilla,program
+look up PHP,PHP,program
+set up Spotify on my machine,Spotify,program
+do we have Shotcut in the repos?,Shotcut,program
+get Docker installed,Docker,program
+i want to remove Wine,Wine,program
+i dont need CloudSync anymore,CloudSync,program
+i need to install Ruby,Ruby,program
+is fzf in the repos?,fzf,program
+install StarDrop,StarDrop,program
+remove GIMP,GIMP,program
+could you install PHP for me?,PHP,program
+"i dont use GlowEdit anymore, remove it",GlowEdit,program
+can we get fzf installed?,fzf,program
+search the repos for Chromium,Chromium,program
+i need fzf installed,fzf,program
+take ImageMagick off my system,ImageMagick,program
+i want to install QEMU,QEMU,program
+get Telegram installed,Telegram,program
+look up TermFlow,TermFlow,program
+remove the Remmina package,Remmina,program
+download and install zsh,zsh,program
+can i install Python3?,Python3,program
+install Spotify if its available,Spotify,program
+install the Brave package,Brave,program
+get the SkyPanel package,SkyPanel,program
+get rid of Ansible,Ansible,program
+find fish,fish,program
+any packages matching CloudSync?,CloudSync,program
+i want to get Java,Java,program
+install curl,curl,program
+search the repos for Go,Go,program
+clean up Timeshift from my system,Timeshift,program
+grab EchoVault for me,EchoVault,program
+download and install IonBridge,IonBridge,program
+i want to install Steam,Steam,program
+do you have Chromium?,Chromium,program
+search the repos for GIMP,GIMP,program
+find anything related to Ruby,Ruby,program
+search for Postman,Postman,program
+install Kdenlive,Kdenlive,program
+i no longer need GIMP,GIMP,program
+find VS Code,VS Code,program
+i want to uninstall Shotcut,Shotcut,program
+remove Telegram,Telegram,program
+do we have PixelForge in the repos?,PixelForge,program
+wipe htop from my machine,htop,program
+find FileZilla,FileZilla,program
+install the DriftPad package,DriftPad,program
+"i dont use Slack anymore, remove it",Slack,program
+put GCC on my computer,GCC,program
+can you find QEMU?,QEMU,program
+remove Darktable,Darktable,program
+do we have Signal in the repos?,Signal,program
+make Perl available on this machine,Perl,program
+clean up Handbrake from my system,Handbrake,program
+what packages are available for Steam?,Steam,program
+id like to have Spotify installed,Spotify,program
+check if FileZilla exists in the repos,FileZilla,program
+can you uninstall Nmap?,Nmap,program
+do you have Redis?,Redis,program
+find anything related to npm,npm,program
+please uninstall Python3,Python3,program
+take Thunderbird off my system,Thunderbird,program
+remove the VS Code package,VS Code,program
+any packages matching Signal?,Signal,program
+i want to get tmux,tmux,program
+i need DriftPad installed,DriftPad,program
+is KeePassXC a package?,KeePassXC,program
+any packages matching npm?,npm,program
+grab wget for me,wget,program
+can you remove Docker?,Docker,program
+download and install OpenSSH,OpenSSH,program
+is FFmpeg a package?,FFmpeg,program
+"i installed OBS by mistake, remove it",OBS,program
+query the repos for curl,curl,program
+i no longer need OpenSSH,OpenSSH,program
+grab Neovim for me,Neovim,program
+erase Redis,Redis,program
+could you remove Shotcut for me?,Shotcut,program
+can i install Discord?,Discord,program
+"i want to use htop, can you install it?",htop,program
+show me what comes up for NeonShell,NeonShell,program
+get rid of VLC,VLC,program
+take Obsidian off my system,Obsidian,program
+"i dont use wget anymore, remove it",wget,program
+look for the Telegram package,Telegram,program
+uninstall FFmpeg,FFmpeg,program
+i want to uninstall DriftPad,DriftPad,program
+can we get SkyPanel installed?,SkyPanel,program
+look for OpenSSH in the package manager,OpenSSH,program
+add PHP to my system,PHP,program
+can you search for Ansible?,Ansible,program
+install Remmina,Remmina,program
+put PyCharm on my computer,PyCharm,program
+i want Docker gone,Docker,program
+i want to install Thunderbird,Thunderbird,program
+i want to install Nmap,Nmap,program
+id like to have Wireshark installed,Wireshark,program
+drop Discord from my system,Discord,program
+i need to get VS Code installed,VS Code,program
+can you remove Nmap?,Nmap,program
+can you install ImageMagick?,ImageMagick,program
+look up bat in the repos,bat,program
+i want to remove OBS,OBS,program
+i need to install Obsidian,Obsidian,program
+query the repos for Handbrake,Handbrake,program
+find the Node.js package,Node.js,program
+uninstall the vim package,vim,program
+i need Firefox installed,Firefox,program
+find Redis,Redis,program
+can you uninstall PixelForge?,PixelForge,program
+find the Audacity package,Audacity,program
+i want Chromium on my system,Chromium,program
+find anything related to Shotcut,Shotcut,program
+"i want to use Git, can you install it?",Git,program
+uninstall the Docker package,Docker,program
+can we get Inkscape installed?,Inkscape,program
+can we get Postman installed?,Postman,program
+take Thunderbird out of my system,Thunderbird,program
+i would like to install Telegram,Telegram,program
+look for the PulseView package,PulseView,program
+uninstall NeonShell,NeonShell,program
+get Rust for me,Rust,program
+get the Slack package,Slack,program
+i need to get Java installed,Java,program
+is Git in the repos?,Git,program
+check if Git is available,Git,program
+set up Steam for me,Steam,program
+do you have Nmap?,Nmap,program
+i want to know if fish is available,fish,program
+can you look up ripgrep for me?,ripgrep,program
+is Firefox a package?,Firefox,program
+"i want to use Thunderbird, can you install it?",Thunderbird,program
+install LibreOffice,LibreOffice,program
+could you remove Obsidian for me?,Obsidian,program
+erase PulseView,PulseView,program
+is curl a package?,curl,program
+find anything related to ripgrep,ripgrep,program
+i want to install VirtualBox,VirtualBox,program
+purge GCC from my system,GCC,program
+query the repos for NovaDock,NovaDock,program
+is Java available?,Java,program
+can you find Go?,Go,program
+show me results for tmux,tmux,program
+can you install npm for me?,npm,program
+make wget available on this machine,wget,program
+uninstall Node.js,Node.js,program
+please uninstall FileZilla,FileZilla,program
+check if Zoom exists in the repos,Zoom,program
+is tmux available in the repository?,tmux,program
+i would like to install Inkscape,Inkscape,program
+is bat available?,bat,program
+i want to install Blender,Blender,program
+put Node.js on my computer,Node.js,program
+"Obsidian is taking up space, remove it",Obsidian,program
+can you install Redis?,Redis,program
+drop Wine from my system,Wine,program
+make Remmina available on this machine,Remmina,program
+is VaultPass installable?,VaultPass,program
+find the Obsidian package,Obsidian,program
+install PostgreSQL please,PostgreSQL,program
+is VirtualBox in the repos?,VirtualBox,program
+can you search for Wireshark?,Wireshark,program
+look for Audacity in the package manager,Audacity,program
+show me what comes up for Wine,Wine,program
+i want Spotify on my system,Spotify,program
+fetch Node.js and install it,Node.js,program
+install npm please,npm,program
+is Thunderbird a package?,Thunderbird,program
+look for VirtualBox,VirtualBox,program
+how can i install Postman?,Postman,program
+check if Ruby is available,Ruby,program
+fetch VLC and install it,VLC,program
+can you look up Redis for me?,Redis,program
+clean up Zoom from my system,Zoom,program
+i need to install VS Code,VS Code,program
+i want to get rid of OpenSSH,OpenSSH,program
+remove Nmap,Nmap,program
+clean up Telegram from my system,Telegram,program
+i need to install PixelForge,PixelForge,program
+can i install PulseView?,PulseView,program
+search for PHP,PHP,program
+check if Chromium is available,Chromium,program
+find the vim package,vim,program
+take ImageMagick out of my system,ImageMagick,program
+how do i uninstall CMake?,CMake,program
+search for btop,btop,program
+please remove SkyPanel,SkyPanel,program
+grab QEMU for me,QEMU,program
+strip QEMU out,QEMU,program
+can you uninstall PulseView?,PulseView,program
+set up FileZilla for me,FileZilla,program
+how do i uninstall htop?,htop,program
+check if OpenSSH is available,OpenSSH,program
+get Brave for me,Brave,program
+set up Git on my machine,Git,program
+do we have Remmina in the repos?,Remmina,program
+set up Firefox for me,Firefox,program
+take EchoVault out of my system,EchoVault,program
+wipe GCC from my machine,GCC,program
+please remove PyCharm,PyCharm,program
+get Signal for me,Signal,program
+can you uninstall vim?,vim,program
+take GitHub Desktop off my system,GitHub Desktop,program
+get npm off my computer,npm,program
+show me what comes up for VLC,VLC,program
+strip Brave out,Brave,program
+look up Remmina in the repos,Remmina,program
+do you have Go?,Go,program
+is Node.js installable?,Node.js,program
+set up Perl on my machine,Perl,program
+i want to remove qBittorrent,qBittorrent,program
+can we get Transmission installed?,Transmission,program
+set up curl on my machine,curl,program
+set up Obsidian on my machine,Obsidian,program
+i want zsh on my system,zsh,program
+i would like to install Handbrake,Handbrake,program
+check if PHP exists in the repos,PHP,program
+erase Krita,Krita,program
+"i want to use Neovim, can you install it?",Neovim,program
+can you install PyCharm?,PyCharm,program
+i want to know if wget is available,wget,program
+"i dont have Kdenlive, can you get it?",Kdenlive,program
+download and install Go,Go,program
+get GlowEdit installed,GlowEdit,program
+id like to have fzf installed,fzf,program
+wipe PHP from my machine,PHP,program
+please install GIMP,GIMP,program
+is bat installable?,bat,program
+find ProxLink,ProxLink,program
+install PulseView if its available,PulseView,program
+how do i uninstall Transmission?,Transmission,program
+go ahead and install ripgrep,ripgrep,program
+please install ripgrep,ripgrep,program
+look for the Discord package,Discord,program
+wipe KeePassXC from my machine,KeePassXC,program
+i need Docker installed,Docker,program
+is SkyPanel installable?,SkyPanel,program
+i need to install Timeshift,Timeshift,program
+look for CMake,CMake,program
+i need to get ImageMagick installed,ImageMagick,program
+delete ripgrep,ripgrep,program
+set up VLC on my machine,VLC,program
+"i installed VirtualBox by mistake, remove it",VirtualBox,program
+can you find Ansible?,Ansible,program
+id like to have Go installed,Go,program
+search for Rust,Rust,program
+look for ImageMagick,ImageMagick,program
+check if Lutris exists in the repos,Lutris,program
+look up vim,vim,program
+look for the GParted package,GParted,program
+can you search for Slack?,Slack,program
+can you uninstall Node.js?,Node.js,program
+clean up GParted from my system,GParted,program
+i dont need Wireshark anymore,Wireshark,program
+can we get ripgrep installed?,ripgrep,program
+can you uninstall LibreOffice?,LibreOffice,program
+strip GParted out,GParted,program
+grab bat for me,bat,program
+i want to know if Git is available,Git,program
+get PixelForge installed,PixelForge,program
+strip VaultPass out,VaultPass,program
+i want to get rid of Discord,Discord,program
+i want Ruby on my system,Ruby,program
+is PyCharm in the repos?,PyCharm,program
+look up Spotify,Spotify,program
+uninstall the VaultPass package,VaultPass,program
+can you install GCC for me?,GCC,program
+take Git out of my system,Git,program
+can you uninstall FFmpeg for me?,FFmpeg,program
+set up Docker for me,Docker,program
+i no longer need Slack,Slack,program
+could you install npm for me?,npm,program
+can i install Chromium?,Chromium,program
+look for Zoom,Zoom,program
+clean up Slack from my system,Slack,program
+do we have tmux in the repos?,tmux,program
+"i dont use VLC anymore, remove it",VLC,program
+grab VirtualBox for me,VirtualBox,program
+i want to uninstall TermFlow,TermFlow,program
+install PyCharm please,PyCharm,program
+wipe Perl from my machine,Perl,program
+fetch CMake and install it,CMake,program
+i dont need Go anymore,Go,program
+take FluxNote out of my system,FluxNote,program
+i want OpenSSH on my system,OpenSSH,program
+erase Remmina,Remmina,program
+drop VirtualBox from my system,VirtualBox,program
+grab Chromium for me,Chromium,program
+remove KeePassXC,KeePassXC,program
+i want to know if btop is available,btop,program
+can you uninstall Lutris?,Lutris,program
+strip Darktable out,Darktable,program
+is Perl available in the repository?,Perl,program
+set up GCC for me,GCC,program
+is fish available in the repository?,fish,program
+i would like to install Transmission,Transmission,program
+can you remove Redis?,Redis,program
+uninstall the Krita package,Krita,program
+search for Nginx,Nginx,program
+i need to install Zoom,Zoom,program
+search for Wireshark,Wireshark,program
+get Zoom installed,Zoom,program
+is Wine a package?,Wine,program
+i want Timeshift on my system,Timeshift,program
+"i dont use Inkscape anymore, remove it",Inkscape,program
+check if Shotcut is available,Shotcut,program
+look for the Timeshift package,Timeshift,program
+install the TermFlow package,TermFlow,program
+go ahead and install zsh,zsh,program
+could you install Ruby for me?,Ruby,program
+does ripgrep exist in the package manager?,ripgrep,program
+i want to get rid of Audacity,Audacity,program
+add ripgrep to my system,ripgrep,program
+please uninstall Lutris,Lutris,program
+can we get Go installed?,Go,program
+"i dont have ProxLink, can you get it?",ProxLink,program
+go ahead and install StarDrop,StarDrop,program
+can you uninstall Go?,Go,program
+please remove CloudSync,CloudSync,program
+please remove fish,fish,program
+can you find Handbrake?,Handbrake,program
+what packages are available for Flatpak?,Flatpak,program
+drop Ruby from my system,Ruby,program
+any packages matching GitHub Desktop?,GitHub Desktop,program
+is KeePassXC in the repos?,KeePassXC,program
+"i dont use PostgreSQL anymore, remove it",PostgreSQL,program
+please install Handbrake,Handbrake,program
+can you install Node.js?,Node.js,program
+can you search for StarDrop?,StarDrop,program
+erase Timeshift,Timeshift,program
+look for Firefox in the package manager,Firefox,program
+could you remove LibreOffice for me?,LibreOffice,program
+look for Postman,Postman,program
+"btop is taking up space, remove it",btop,program
+please uninstall FluxNote,FluxNote,program
+install EchoVault if its available,EchoVault,program
+strip Flatpak out,Flatpak,program
+could you remove Blender for me?,Blender,program
+can you find Kdenlive?,Kdenlive,program
+"i dont use Shotcut anymore, remove it",Shotcut,program
+strip htop out,htop,program
+put Flatpak on my computer,Flatpak,program
+look for the Transmission package,Transmission,program
+get the htop package,htop,program
+is Neovim available in the repository?,Neovim,program
+can you find qBittorrent?,qBittorrent,program
+i want curl gone,curl,program
+i want to get Chromium,Chromium,program
+how do i install GParted?,GParted,program
+do you have Postman?,Postman,program
+install Krita please,Krita,program
+can you uninstall Go for me?,Go,program
+put GParted on my computer,GParted,program
+purge Blender from my system,Blender,program
+check if npm is available,npm,program
+wipe FFmpeg from my machine,FFmpeg,program
+show me results for DriftPad,DriftPad,program
+look up Telegram in the repos,Telegram,program
+i want VaultPass on my system,VaultPass,program
+search the repos for Docker,Docker,program
+get rid of SkyPanel,SkyPanel,program
+could you install FFmpeg for me?,FFmpeg,program
+i need to get Redis installed,Redis,program
+get the IonBridge package,IonBridge,program
+could you remove tmux for me?,tmux,program
+go ahead and install Slack,Slack,program
+get rid of Wine,Wine,program
+query the repos for Neovim,Neovim,program
+"i dont use fzf anymore, remove it",fzf,program
+"Remmina is taking up space, remove it",Remmina,program
+take Zoom out of my system,Zoom,program
+"curl is taking up space, remove it",curl,program
+can you look up htop for me?,htop,program
+search the repos for Redis,Redis,program
+can you uninstall Signal for me?,Signal,program
+how do i install VS Code?,VS Code,program
+remove Lutris,Lutris,program
+i want to get FileZilla,FileZilla,program
+search the repos for LibreOffice,LibreOffice,program
+can you look up Krita for me?,Krita,program
+please install Wine,Wine,program
+strip Ruby out,Ruby,program
+erase StarDrop,StarDrop,program
+look for Thunderbird,Thunderbird,program
+show me results for KeePassXC,KeePassXC,program
+"i dont have FFmpeg, can you get it?",FFmpeg,program
+set up SkyPanel on my machine,SkyPanel,program
+i dont need Transmission anymore,Transmission,program
+how do i remove Steam?,Steam,program
+clean up VLC from my system,VLC,program
+i dont need Postman anymore,Postman,program
+show me results for EchoVault,EchoVault,program
+"i want to use LibreOffice, can you install it?",LibreOffice,program
+i dont need OpenSSH anymore,OpenSSH,program
+how can i install Node.js?,Node.js,program
+do you have VirtualBox?,VirtualBox,program
+can you uninstall Nginx for me?,Nginx,program
+how can i install Perl?,Perl,program
+get Blender off my computer,Blender,program
+i want to remove StarDrop,StarDrop,program
+look for Brave in the package manager,Brave,program
+set up NeonShell on my machine,NeonShell,program
+fetch fzf and install it,fzf,program
+i want to get rid of Spotify,Spotify,program
+search for Inkscape,Inkscape,program
+set up Flatpak on my machine,Flatpak,program
+put FFmpeg on my computer,FFmpeg,program
+wipe Lutris from my machine,Lutris,program
+is Darktable a package?,Darktable,program
+get Thunderbird installed,Thunderbird,program
+id like to have Slack installed,Slack,program
+please uninstall Kdenlive,Kdenlive,program
+wipe Firefox from my machine,Firefox,program
+find Kdenlive,Kdenlive,program
+clean up Wireshark from my system,Wireshark,program
+"i installed GParted by mistake, remove it",GParted,program
+how do i uninstall Krita?,Krita,program
+can you uninstall IonBridge for me?,IonBridge,program
+i need to get Wine installed,Wine,program
+"i want to use Slack, can you install it?",Slack,program
+i need to get GParted installed,GParted,program
+look for npm in the package manager,npm,program
+please remove Node.js,Node.js,program
+install the VLC package,VLC,program
+could you remove OpenSSH for me?,OpenSSH,program
+purge Obsidian from my system,Obsidian,program
+look for GCC,GCC,program
+is Timeshift a package?,Timeshift,program
+i want LibreOffice on my system,LibreOffice,program
+remove the Zoom package,Zoom,program
+search for PixelForge,PixelForge,program
+remove the curl package,curl,program
+look for Obsidian in the package manager,Obsidian,program
+uninstall fish,fish,program
+is Blender available in the repository?,Blender,program
+delete LibreOffice,LibreOffice,program
+i dont need GitHub Desktop anymore,GitHub Desktop,program
+can you remove Ansible?,Ansible,program
+i no longer need PyCharm,PyCharm,program
+put OpenSSH on my computer,OpenSSH,program
+"i want to use Python3, can you install it?",Python3,program
+can you install Postman for me?,Postman,program
+i want to install Signal,Signal,program
+"i dont have htop, can you get it?",htop,program
+show me results for Transmission,Transmission,program
+how do i install Signal?,Signal,program
+is Wine installable?,Wine,program
+find GitHub Desktop,GitHub Desktop,program
+can we get bat installed?,bat,program
+how do i remove Python3?,Python3,program
+can you install KeePassXC?,KeePassXC,program
+drop EchoVault from my system,EchoVault,program
+uninstall the ripgrep package,ripgrep,program
+look for Darktable,Darktable,program
+get QEMU for me,QEMU,program
+check if OBS exists in the repos,OBS,program
+install OpenSSH,OpenSSH,program
+how can i install Brave?,Brave,program
+show me what comes up for FileZilla,FileZilla,program
+do we have wget in the repos?,wget,program
+i dont need Flatpak anymore,Flatpak,program
+wipe SkyPanel from my machine,SkyPanel,program
+"i dont have CMake, can you get it?",CMake,program
+get Steam installed,Steam,program
+i want to uninstall Discord,Discord,program
+i want to get rid of Ruby,Ruby,program
+get rid of Discord,Discord,program
+go ahead and install Remmina,Remmina,program
+look for the EchoVault package,EchoVault,program
+can you install htop?,htop,program
+search the repos for Git,Git,program
+i dont need Ansible anymore,Ansible,program
+could you remove Telegram for me?,Telegram,program
+is Docker available in the repository?,Docker,program
+show me what comes up for NovaDock,NovaDock,program
+strip ImageMagick out,ImageMagick,program
+"i dont use tmux anymore, remove it",tmux,program
+i dont need btop anymore,btop,program
+is GIMP a package?,GIMP,program
+search the repos for Firefox,Firefox,program
+clean up NeonShell from my system,NeonShell,program
+show me results for PHP,PHP,program
+i want to know if GParted is available,GParted,program
+can you remove Kdenlive?,Kdenlive,program
+uninstall the Java package,Java,program
+grab Python3 for me,Python3,program
+can you remove Signal?,Signal,program
+show me what comes up for Ruby,Ruby,program
+i want to install Ansible,Ansible,program
+uninstall DriftPad,DriftPad,program
+look up Inkscape in the repos,Inkscape,program
+take zsh off my system,zsh,program
+show me results for Go,Go,program
+is LibreOffice a package?,LibreOffice,program
+wipe OBS from my machine,OBS,program
+search for ripgrep,ripgrep,program
+check if VLC exists in the repos,VLC,program
+get the Audacity package,Audacity,program
+any packages matching Shotcut?,Shotcut,program
+is Spotify installable?,Spotify,program
+is Lutris installable?,Lutris,program
+wipe Redis from my machine,Redis,program
+i want to get rid of PixelForge,PixelForge,program
+download and install Transmission,Transmission,program
+can you uninstall qBittorrent?,qBittorrent,program
+search the repos for zsh,zsh,program
+can i install GlowEdit?,GlowEdit,program
+i no longer need curl,curl,program
+download and install DriftPad,DriftPad,program
+download and install Darktable,Darktable,program
+take ProxLink off my system,ProxLink,program
+i want to get Ruby,Ruby,program
+"i want to use FFmpeg, can you install it?",FFmpeg,program
+purge NovaDock from my system,NovaDock,program
+"i dont use GCC anymore, remove it",GCC,program
+remove the PostgreSQL package,PostgreSQL,program
+i want to remove Firefox,Firefox,program
+install Perl if its available,Perl,program
+install Signal if its available,Signal,program
+search for Nmap,Nmap,program
+is FluxNote available?,FluxNote,program
+can you find Lutris?,Lutris,program
+i want Telegram on my system,Telegram,program
+i need to get Neovim installed,Neovim,program
+find anything related to Flatpak,Flatpak,program
+i dont need Thunderbird anymore,Thunderbird,program
+set up npm on my machine,npm,program
+install the GlowEdit package,GlowEdit,program
+find anything related to Brave,Brave,program
+look for qBittorrent in the package manager,qBittorrent,program
+i want to know if Node.js is available,Node.js,program
+can you install Lutris for me?,Lutris,program
+i need to get VirtualBox installed,VirtualBox,program
+is VS Code a package?,VS Code,program
+remove Zoom,Zoom,program
+get the ImageMagick package,ImageMagick,program
+look for Slack in the package manager,Slack,program
+get Postman off my computer,Postman,program
+take Chromium off my system,Chromium,program
+i need to get Rust installed,Rust,program
+wipe Chromium from my machine,Chromium,program
+how do i install GIMP?,GIMP,program
+check if Docker is available,Docker,program
+look for zsh,zsh,program
+can you search for Krita?,Krita,program
+id like to have vim installed,vim,program
+"i dont use GIMP anymore, remove it",GIMP,program
+get rid of Brave,Brave,program
+grab NeonShell for me,NeonShell,program
+install CMake please,CMake,program
+can you install Neovim?,Neovim,program
+can you search for Lutris?,Lutris,program
+do you have wget?,wget,program
+erase Slack,Slack,program
+look up PostgreSQL,PostgreSQL,program
+install Nginx please,Nginx,program
+i want to uninstall wget,wget,program
+get ProxLink installed,ProxLink,program
+query the repos for htop,htop,program
+please install VS Code,VS Code,program
+check if bat is available,bat,program
+how do i remove wget?,wget,program
+does Telegram exist in the package manager?,Telegram,program
+check if Obsidian exists in the repos,Obsidian,program
+remove Ansible,Ansible,program
+install QEMU please,QEMU,program
+drop bat from my system,bat,program
+find the tmux package,tmux,program
+i want Nginx on my system,Nginx,program
+get rid of Inkscape,Inkscape,program
+can you uninstall Firefox?,Firefox,program
+can you install PulseView for me?,PulseView,program
+can you uninstall Neovim?,Neovim,program
+add Timeshift to my system,Timeshift,program
+look for GIMP,GIMP,program
+i want PixelForge gone,PixelForge,program
+look for PHP,PHP,program
+look for Firefox,Firefox,program
+wipe Brave from my machine,Brave,program
+please uninstall zsh,zsh,program
+show me what comes up for Python3,Python3,program
+download and install PostgreSQL,PostgreSQL,program
+remove Docker,Docker,program
+i need Handbrake installed,Handbrake,program
+search for NeonShell,NeonShell,program
+remove the btop package,btop,program
+please uninstall CloudSync,CloudSync,program
+look up GParted in the repos,GParted,program
+remove the KeePassXC package,KeePassXC,program
+install the wget package,wget,program
+any packages matching Nmap?,Nmap,program
+does GCC exist in the package manager?,GCC,program
+can you install PHP?,PHP,program
+check if Spotify is available,Spotify,program
+uninstall TermFlow,TermFlow,program
+i need to get Obsidian installed,Obsidian,program
+uninstall the Perl package,Perl,program
+search for PostgreSQL,PostgreSQL,program
+show me results for Kdenlive,Kdenlive,program
+i want to get Darktable,Darktable,program
+grab GCC for me,GCC,program
+can you search for GCC?,GCC,program
+how can i install Darktable?,Darktable,program
+fetch fish and install it,fish,program
+remove the Neovim package,Neovim,program
+is Blender installable?,Blender,program
+look for Redis,Redis,program
+search the repos for CloudSync,CloudSync,program
+how do i install Obsidian?,Obsidian,program
+how can i install Shotcut?,Shotcut,program
+i want VirtualBox on my system,VirtualBox,program
+wipe Timeshift from my machine,Timeshift,program
+i want to uninstall NovaDock,NovaDock,program
+can we get Node.js installed?,Node.js,program
+i want to remove FileZilla,FileZilla,program
+set up Java for me,Java,program
+query the repos for Audacity,Audacity,program
+take Git off my system,Git,program
+i want to know if VS Code is available,VS Code,program
+can you uninstall VaultPass for me?,VaultPass,program
+delete Transmission,Transmission,program
+is vim available?,vim,program
+get the Python3 package,Python3,program
+can you uninstall qBittorrent for me?,qBittorrent,program
+add zsh to my system,zsh,program
+look up Steam in the repos,Steam,program
+how can i install Audacity?,Audacity,program
+look for Spotify,Spotify,program
+search for Java,Java,program
+check if fish exists in the repos,fish,program
+install OBS,OBS,program
+i no longer need VS Code,VS Code,program
+is VirtualBox installable?,VirtualBox,program
+download and install Python3,Python3,program
+i need Nmap installed,Nmap,program
+"Neovim is taking up space, remove it",Neovim,program
+is curl in the repos?,curl,program
+can you install Timeshift?,Timeshift,program
+download and install Blender,Blender,program
+i need to get tmux installed,tmux,program
+is VLC installable?,VLC,program
+can we get NovaDock installed?,NovaDock,program
+is Flatpak available?,Flatpak,program
+uninstall Spotify,Spotify,program
+does Transmission exist in the package manager?,Transmission,program
+get btop installed,btop,program
+i want to uninstall Blender,Blender,program
+is QEMU installable?,QEMU,program
+is PyCharm available in the repository?,PyCharm,program
+download and install CloudSync,CloudSync,program
+i want to uninstall Python3,Python3,program
+i would like to install TermFlow,TermFlow,program
+can i install htop?,htop,program
+purge Firefox from my system,Firefox,program
+can you find Java?,Java,program
+can you find Wine?,Wine,program
+i want to install Discord,Discord,program
+search the repos for Ruby,Ruby,program
+is Discord available?,Discord,program
+check if QEMU is available,QEMU,program
+delete Wireshark,Wireshark,program
+set up wget for me,wget,program
+i no longer need Git,Git,program
+id like to have wget installed,wget,program
+is zsh a package?,zsh,program
+get the KeePassXC package,KeePassXC,program
+look up Ansible in the repos,Ansible,program
+drop Audacity from my system,Audacity,program
+check if ImageMagick is available,ImageMagick,program
+can i install Thunderbird?,Thunderbird,program
+search the repos for FFmpeg,FFmpeg,program
+please remove LibreOffice,LibreOffice,program
+does CloudSync exist in the package manager?,CloudSync,program
+how do i remove PHP?,PHP,program
+find the Wireshark package,Wireshark,program
+how do i uninstall TermFlow?,TermFlow,program
+i want to get rid of CMake,CMake,program
+get Kdenlive off my computer,Kdenlive,program
+i want to know if Inkscape is available,Inkscape,program
+can you install FluxNote for me?,FluxNote,program
+erase GIMP,GIMP,program
+query the repos for Slack,Slack,program
+"i installed Perl by mistake, remove it",Perl,program
+get GParted installed,GParted,program
+find the FFmpeg package,FFmpeg,program
+please install Ruby,Ruby,program
+look for the Rust package,Rust,program
+remove the FluxNote package,FluxNote,program
+i want to get rid of Go,Go,program
+look for VLC,VLC,program
+delete Inkscape,Inkscape,program
+what packages are available for Zoom?,Zoom,program
+how do i uninstall Redis?,Redis,program
+get rid of PHP,PHP,program
+look for SkyPanel,SkyPanel,program
+i dont need Nmap anymore,Nmap,program
+can you search for zsh?,zsh,program
+get Spotify installed,Spotify,program
+i want to uninstall fish,fish,program
+take wget off my system,wget,program
+i want to install Handbrake,Handbrake,program
+can you uninstall GParted?,GParted,program
+i need to get EchoVault installed,EchoVault,program
+look up DriftPad,DriftPad,program
+strip PulseView out,PulseView,program
+can you uninstall QEMU for me?,QEMU,program
+check if GitHub Desktop is available,GitHub Desktop,program
+i want to install Nginx,Nginx,program
+get the OBS package,OBS,program
+could you remove Inkscape for me?,Inkscape,program
+add OBS to my system,OBS,program
+can you remove Git?,Git,program
+can you uninstall Steam for me?,Steam,program
+go ahead and install VaultPass,VaultPass,program
+i want to know if Thunderbird is available,Thunderbird,program
+take Darktable out of my system,Darktable,program
+remove VirtualBox,VirtualBox,program
+find OBS,OBS,program
+do we have TermFlow in the repos?,TermFlow,program
+i need to get GitHub Desktop installed,GitHub Desktop,program
+set up OBS for me,OBS,program
+can you uninstall npm?,npm,program
+add PostgreSQL to my system,PostgreSQL,program
+i need qBittorrent installed,qBittorrent,program
+i would like to install Lutris,Lutris,program
+go ahead and install Nmap,Nmap,program
+can you remove OpenSSH?,OpenSSH,program
+install Go if its available,Go,program
+is fzf available?,fzf,program
+do you have Transmission?,Transmission,program
+is Slack installable?,Slack,program
+erase GlowEdit,GlowEdit,program
+i want to get rid of htop,htop,program
+"i dont use Ruby anymore, remove it",Ruby,program
+does VS Code exist in the package manager?,VS Code,program
+what packages are available for ImageMagick?,ImageMagick,program
+id like to have CMake installed,CMake,program
+show me what comes up for fzf,fzf,program
+get the CloudSync package,CloudSync,program
+i want to get rid of npm,npm,program
+grab FileZilla for me,FileZilla,program
+how do i install Transmission?,Transmission,program
+i want to get PulseView,PulseView,program
+can you install Wireshark for me?,Wireshark,program
+i want to uninstall CMake,CMake,program
+look up Darktable,Darktable,program
+can you find Thunderbird?,Thunderbird,program
+any packages matching StarDrop?,StarDrop,program
+show me what comes up for Chromium,Chromium,program
+install the Redis package,Redis,program
+i want to get zsh,zsh,program
+grab Kdenlive for me,Kdenlive,program
+is Remmina in the repos?,Remmina,program
+check if Discord exists in the repos,Discord,program
+delete fish,fish,program
+"i installed Timeshift by mistake, remove it",Timeshift,program
+how do i uninstall wget?,wget,program
+can you look up fish for me?,fish,program
+what packages are available for QEMU?,QEMU,program
+get rid of Handbrake,Handbrake,program
+i need to install PostgreSQL,PostgreSQL,program
+find anything related to Blender,Blender,program
+"i dont have Thunderbird, can you get it?",Thunderbird,program
+can you look up Handbrake for me?,Handbrake,program
+look up DriftPad in the repos,DriftPad,program
+i dont need PHP anymore,PHP,program
+i want to install KeePassXC,KeePassXC,program
+check if vim is available,vim,program
+remove the Go package,Go,program
+any packages matching Python3?,Python3,program
+is IonBridge installable?,IonBridge,program
+clean up Spotify from my system,Spotify,program
+grab FluxNote for me,FluxNote,program
+set up Lutris on my machine,Lutris,program
+get GParted for me,GParted,program
+wipe Darktable from my machine,Darktable,program
+please remove QEMU,QEMU,program
+delete Perl,Perl,program
+i want GitHub Desktop gone,GitHub Desktop,program
+strip Perl out,Perl,program
+i want vim on my system,vim,program
+can you uninstall vim for me?,vim,program
+install bat please,bat,program
+"i installed GitHub Desktop by mistake, remove it",GitHub Desktop,program
+look up Inkscape,Inkscape,program
+any packages matching Audacity?,Audacity,program
+get the curl package,curl,program
+"i installed KeePassXC by mistake, remove it",KeePassXC,program
+look up Handbrake in the repos,Handbrake,program
+search for Zoom,Zoom,program
+i want to uninstall Lutris,Lutris,program
+query the repos for GitHub Desktop,GitHub Desktop,program
+is qBittorrent in the repos?,qBittorrent,program
+get Rust off my computer,Rust,program
+i no longer need GParted,GParted,program
+i no longer need bat,bat,program
+do you have LibreOffice?,LibreOffice,program
+can you find OpenSSH?,OpenSSH,program
+make Telegram available on this machine,Telegram,program
+add Zoom to my system,Zoom,program
+wipe Python3 from my machine,Python3,program
+is Timeshift available?,Timeshift,program
+install the tmux package,tmux,program
+can you uninstall ripgrep?,ripgrep,program
+could you remove Thunderbird for me?,Thunderbird,program
+wipe PostgreSQL from my machine,PostgreSQL,program
+take Nginx off my system,Nginx,program
+get Remmina installed,Remmina,program
+can you install GIMP?,GIMP,program
+please install Audacity,Audacity,program
+download and install Firefox,Firefox,program
+check if Signal exists in the repos,Signal,program
+can you uninstall fzf for me?,fzf,program
+i want to install Inkscape,Inkscape,program
+can you install FluxNote?,FluxNote,program
+go ahead and install Inkscape,Inkscape,program
+download and install Slack,Slack,program
+is Docker a package?,Docker,program
+i want Remmina on my system,Remmina,program
+uninstall the Nginx package,Nginx,program
+remove ripgrep,ripgrep,program
+can you remove Zoom?,Zoom,program
+i want Spotify gone,Spotify,program
+install the Discord package,Discord,program
+is GParted in the repos?,GParted,program
+drop Rust from my system,Rust,program
+"i want to use Blender, can you install it?",Blender,program
+i need to install Rust,Rust,program
+install the Krita package,Krita,program
+drop Signal from my system,Signal,program
+put Audacity on my computer,Audacity,program
+do we have Neovim in the repos?,Neovim,program
+"i installed Inkscape by mistake, remove it",Inkscape,program
+look for Rust,Rust,program
+look for wget in the package manager,wget,program
+delete Shotcut,Shotcut,program
+do you have GlowEdit?,GlowEdit,program
+take fzf off my system,fzf,program
+is OBS installable?,OBS,program
+could you remove OBS for me?,OBS,program
+any packages matching GCC?,GCC,program
+i want Node.js gone,Node.js,program
+can i install Telegram?,Telegram,program
+go ahead and install FFmpeg,FFmpeg,program
+wipe Git from my machine,Git,program
+get the Firefox package,Firefox,program
+check if LibreOffice exists in the repos,LibreOffice,program
+id like to have Shotcut installed,Shotcut,program
+set up Java on my machine,Java,program
+do you have Lutris?,Lutris,program
+set up GitHub Desktop for me,GitHub Desktop,program
+do you have zsh?,zsh,program
+download and install VirtualBox,VirtualBox,program
+find anything related to Handbrake,Handbrake,program
+uninstall Chromium,Chromium,program
+"Nginx is taking up space, remove it",Nginx,program
+add Shotcut to my system,Shotcut,program
+i want ImageMagick on my system,ImageMagick,program
+fetch Redis and install it,Redis,program
+can you remove Flatpak?,Flatpak,program
+strip vim out,vim,program
+how do i install Audacity?,Audacity,program
+look for VLC in the package manager,VLC,program
+drop LibreOffice from my system,LibreOffice,program
+please install QEMU,QEMU,program
+show me what comes up for VaultPass,VaultPass,program
+is FFmpeg available?,FFmpeg,program
+take tmux out of my system,tmux,program
+can i install QEMU?,QEMU,program
+i need Nginx installed,Nginx,program
+is htop available?,htop,program
+look up Wireshark in the repos,Wireshark,program
+remove npm,npm,program
+erase Postman,Postman,program
+get IonBridge off my computer,IonBridge,program
+query the repos for Discord,Discord,program
+install fzf,fzf,program
+can you install IonBridge?,IonBridge,program
+go ahead and install Kdenlive,Kdenlive,program
+take PostgreSQL off my system,PostgreSQL,program
+i need to get Krita installed,Krita,program
+i dont need Discord anymore,Discord,program
+find anything related to FluxNote,FluxNote,program
+grab Perl for me,Perl,program
+wipe Slack from my machine,Slack,program
+is Nmap available?,Nmap,program
+drop Docker from my system,Docker,program
+grab Discord for me,Discord,program
+set up Rust for me,Rust,program
+drop curl from my system,curl,program
+purge CMake from my system,CMake,program
+do you have FluxNote?,FluxNote,program
+can you install OBS for me?,OBS,program
+can you uninstall NovaDock?,NovaDock,program
+i want to remove Rust,Rust,program
+get Wine off my computer,Wine,program
+set up vim on my machine,vim,program
+look for Signal in the package manager,Signal,program
+install ripgrep if its available,ripgrep,program
+make vim available on this machine,vim,program
+show me what comes up for Slack,Slack,program
+i need to get Steam installed,Steam,program
+can you uninstall Audacity for me?,Audacity,program
+grab ImageMagick for me,ImageMagick,program
+id like to have htop installed,htop,program
+add PixelForge to my system,PixelForge,program
+any packages matching bat?,bat,program
+look for Brave,Brave,program
+get Nmap off my computer,Nmap,program
+i need to install Transmission,Transmission,program
+do you have FFmpeg?,FFmpeg,program
+"i want to use VLC, can you install it?",VLC,program
+what packages are available for PulseView?,PulseView,program
+"i dont use IonBridge anymore, remove it",IonBridge,program
+download and install qBittorrent,qBittorrent,program
+make Firefox available on this machine,Firefox,program
+can you uninstall VLC for me?,VLC,program
+get rid of VS Code,VS Code,program
+can you remove Thunderbird?,Thunderbird,program
+i want to know if PostgreSQL is available,PostgreSQL,program
+purge bat from my system,bat,program
+how can i install curl?,curl,program
+install GitHub Desktop if its available,GitHub Desktop,program
+"i installed PyCharm by mistake, remove it",PyCharm,program
+"i want to use Discord, can you install it?",Discord,program
+could you remove Java for me?,Java,program
+remove Handbrake,Handbrake,program
+install Chromium,Chromium,program
+how do i install fish?,fish,program
+get FileZilla installed,FileZilla,program
+uninstall ImageMagick,ImageMagick,program
+i want Go on my system,Go,program
+how do i install npm?,npm,program
+add ProxLink to my system,ProxLink,program
+get rid of Steam,Steam,program
+"qBittorrent is taking up space, remove it",qBittorrent,program
+is Node.js available in the repository?,Node.js,program
+find the PostgreSQL package,PostgreSQL,program
+get the Redis package,Redis,program
+can you uninstall Telegram for me?,Telegram,program
+get Kdenlive installed,Kdenlive,program
+"i want to use Flatpak, can you install it?",Flatpak,program
+find curl,curl,program
+search the repos for Steam,Steam,program
+can you look up Shotcut for me?,Shotcut,program
+download and install Zoom,Zoom,program
+can we get GitHub Desktop installed?,GitHub Desktop,program
+can you remove FileZilla?,FileZilla,program
+put LibreOffice on my computer,LibreOffice,program
+find the IonBridge package,IonBridge,program
+do you have FileZilla?,FileZilla,program
+take Audacity off my system,Audacity,program
+i want to remove Nginx,Nginx,program
+search for OBS,OBS,program
+could you remove Flatpak for me?,Flatpak,program
+set up GitHub Desktop on my machine,GitHub Desktop,program
+search for Docker,Docker,program
+get fish off my computer,fish,program
+drop Neovim from my system,Neovim,program
+download and install Signal,Signal,program
+can you uninstall DriftPad for me?,DriftPad,program
+does Python3 exist in the package manager?,Python3,program
+could you remove zsh for me?,zsh,program
+show me results for GlowEdit,GlowEdit,program
+can you search for Wine?,Wine,program
+i want Brave gone,Brave,program
+install Rust,Rust,program
+i want to get rid of Kdenlive,Kdenlive,program
+take tmux off my system,tmux,program
+erase NeonShell,NeonShell,program
+get Git for me,Git,program
+what packages are available for Neovim?,Neovim,program
+install Krita,Krita,program
+remove Rust,Rust,program
+erase GitHub Desktop,GitHub Desktop,program
+i want to get rid of VS Code,VS Code,program
+how do i remove Transmission?,Transmission,program
+download and install Git,Git,program
+i need to install PyCharm,PyCharm,program
+"i dont have btop, can you get it?",btop,program
+is Inkscape in the repos?,Inkscape,program
+take Kdenlive out of my system,Kdenlive,program
+i no longer need Telegram,Telegram,program
+delete bat,bat,program
+show me results for Darktable,Darktable,program
+can you uninstall PHP for me?,PHP,program
+i dont need FileZilla anymore,FileZilla,program
+drop CMake from my system,CMake,program
+find LibreOffice,LibreOffice,program
+query the repos for fzf,fzf,program
+is Python3 in the repos?,Python3,program
+i want zsh gone,zsh,program
+check if VS Code is available,VS Code,program
+set up Timeshift on my machine,Timeshift,program
+go ahead and install VS Code,VS Code,program
+"VLC is taking up space, remove it",VLC,program
+could you install qBittorrent for me?,qBittorrent,program
+how can i install Obsidian?,Obsidian,program
+install the VaultPass package,VaultPass,program
+"i dont use KeePassXC anymore, remove it",KeePassXC,program
+i want fish on my system,fish,program
+remove Neovim,Neovim,program
+how do i uninstall Remmina?,Remmina,program
+can you find NeonShell?,NeonShell,program
+any packages matching wget?,wget,program
+is ripgrep available in the repository?,ripgrep,program
+download and install Chromium,Chromium,program
+show me results for Java,Java,program
+please uninstall PostgreSQL,PostgreSQL,program
+how can i install Steam?,Steam,program
+wipe Blender from my machine,Blender,program
+how do i install Telegram?,Telegram,program
+is Flatpak in the repos?,Flatpak,program
+is CMake installable?,CMake,program
+check if ProxLink is available,ProxLink,program
+what packages are available for PostgreSQL?,PostgreSQL,program
+i want to uninstall tmux,tmux,program
+get GIMP off my computer,GIMP,program
+i dont need Remmina anymore,Remmina,program
+download and install KeePassXC,KeePassXC,program
+set up Handbrake for me,Handbrake,program
+do we have Spotify in the repos?,Spotify,program
+check if Nginx exists in the repos,Nginx,program
+look for curl,curl,program
+get rid of Flatpak,Flatpak,program
+i want to get Wireshark,Wireshark,program
+"i dont use Handbrake anymore, remove it",Handbrake,program
+look for the GIMP package,GIMP,program
+find the Flatpak package,Flatpak,program
+search the repos for PyCharm,PyCharm,program
+add Ansible to my system,Ansible,program
+id like to have Nginx installed,Nginx,program
+how do i install Git?,Git,program
+install the PyCharm package,PyCharm,program
+get the btop package,btop,program
+query the repos for ImageMagick,ImageMagick,program
+can you search for Brave?,Brave,program
+i would like to install Brave,Brave,program
+i want to remove Node.js,Node.js,program
+does Remmina exist in the package manager?,Remmina,program
+i no longer need Krita,Krita,program
+do you have Obsidian?,Obsidian,program
+i dont need Steam anymore,Steam,program
+uninstall the Redis package,Redis,program
+delete qBittorrent,qBittorrent,program
+install Shotcut please,Shotcut,program
+set up Blender on my machine,Blender,program
+strip Wine out,Wine,program
+what packages are available for TermFlow?,TermFlow,program
+query the repos for Wireshark,Wireshark,program
+add TermFlow to my system,TermFlow,program
+i want Lutris on my system,Lutris,program
+how can i install GlowEdit?,GlowEdit,program
+how can i install fish?,fish,program
+uninstall the FileZilla package,FileZilla,program
+look up Rust,Rust,program
+look up Postman,Postman,program
+any packages matching CMake?,CMake,program
+clean up Signal from my system,Signal,program
+please uninstall htop,htop,program
+uninstall the btop package,btop,program
+search the repos for GitHub Desktop,GitHub Desktop,program

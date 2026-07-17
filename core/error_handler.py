@@ -1,0 +1,18 @@
+import logging
+
+class JosehPkgError(Exception):
+    def __init__(self, message, _logger):
+        super().__init__(message)
+        if _logger:
+            _logger.error(message)
+
+class NLPError(JosehPkgError):
+    _logger = logging.getLogger("NLP")
+    def __init__(self, message):
+        super().__init__(message, self._logger)
+
+class InvalidCommand(NLPError):
+    pass
+
+class NoNounDetected(NLPError):
+    pass

@@ -1,0 +1,8 @@
+{
+  "labels":[
+    "install",
+    "remove",
+    "search"
+  ],
+  "threshold":0.5
+}
