@@ -1,4 +1,3 @@
-from core import backends
-intented = backends.detect_pm()
-result = intented.check("kde")
-print(result)
+import os
+script_dir = os.path.dirname(os.path.abspath(__file__))
+print(script_dir)
