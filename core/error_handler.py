@@ -16,3 +16,12 @@ class InvalidCommand(NLPError):
 
 class NoNounDetected(NLPError):
     pass
+
+class BackendError(JosehPkgError):
+    _logger = logging.getLogger("BE")
+    def __init__(self, message):
+        super().__init__(message, self._logger)
+
+class ProgramNotFound(BackendError):
+    pass
+

@@ -5,7 +5,7 @@ from core.error_handler import NLPError, InvalidCommand, NoNounDetected
 
 nlp_logger = logging.getLogger("NLP")
 
-def init_models(CAT_MODEL_PATH='joseh-pkg/core/nlp/joseh_pkg_cat_v1', NER_MODEL_PATH='joseh-pkg/core/nlp/joseh_pkg_ner_v2'):
+def init_models(CAT_MODEL_PATH='core/nlp/joseh_pkg_cat_v1', NER_MODEL_PATH='core/nlp/joseh_pkg_ner_v1'):
     nlp_logger.debug("Starting init of the NLP models")
     try:
         global cat_model 
@@ -40,6 +40,7 @@ def detect_noun_name(text):
         doc = ner_model(text)
         for ent in doc.ents:
             detected_name = ent.text
+            nlp_logger.debug(f"Detected noun: {detected_name}")
             return detected_name
         if not detected_name: 
             raise NoNounDetected(f"No nouns were detected in the phrase {text}")

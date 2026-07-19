@@ -52,8 +52,8 @@ def configure_logging():
 
 def disable_debug_mode():
     main_logger.setLevel(logging.INFO)
-    toolbox_logger.setLevel(logging.INFO)
+    #toolbox_logger.setLevel(logging.INFO)
     nlp_logger.setLevel(logging.INFO)
-    bic_logger.setLevel(logging.INFO)
-    session_logger.setLevel(logging.INFO)
-    cre_logger.setLevel(logging.INFO)
+    #bic_logger.setLevel(logging.INFO)
+    #session_logger.setLevel(logging.INFO)
+    #cre_logger.setLevel(logging.INFO)
