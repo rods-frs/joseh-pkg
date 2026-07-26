@@ -47,7 +47,7 @@ class package_template(ABC):
 
             line_index = 0
             print("Here's what I found, with name and description:")
-            for lines in final_results:
+            for lines in final_results.items():
                 line_index += 1
                 if line_index <= 5:
                     print(lines)

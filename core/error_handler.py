@@ -25,3 +25,8 @@ class BackendError(JosehPkgError):
 class ProgramNotFound(BackendError):
     pass
 
+class FlatpakError(JosehPkgError):
+    _logger = logging.getLogger("FLAT")
+    def __init__(self, message):
+        super().__init__(message, self._logger)
+

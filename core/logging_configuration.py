@@ -50,10 +50,17 @@ def configure_logging():
     cre_logger.addHandler(universal_handler)
     cre_logger.propagate = False
 
+    #//flatpak logger
+    flatpak_logger = logging.getLogger("FLAT")
+    flatpak_logger.setLevel(logging.DEBUG)
+    flatpak_logger.addHandler(universal_handler)
+    flatpak_logger.propagate = False
+
 def disable_debug_mode():
     main_logger.setLevel(logging.INFO)
     #toolbox_logger.setLevel(logging.INFO)
     nlp_logger.setLevel(logging.INFO)
+    flatpak_logger.setLevel(logging.INFO)
     #bic_logger.setLevel(logging.INFO)
     #session_logger.setLevel(logging.INFO)
     #cre_logger.setLevel(logging.INFO)
